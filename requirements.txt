@@ -1,0 +1,5 @@
+humanize==4.13.0
+pandas==2.3.3
+streamlit==1.50.0
+unicode_tr==0.6.1
+openpyxl==3.1.5
